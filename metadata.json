@@ -1,0 +1,7 @@
+{
+  "name": "OmniAudit Call Intelligence",
+  "description": "A comprehensive call center audit tool that transcribes, analyzes, and groups customer interactions using Gemini AI. Provides deep insights into agent performance and customer satisfaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
